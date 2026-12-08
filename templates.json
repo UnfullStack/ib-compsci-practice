@@ -1,0 +1,8 @@
+{
+    "question_templates":{
+        "pros_cons": {
+            "start": "State one advantage and disadvantage of ",
+            "end": "."
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "topics":{
+        "A1: Computer fundamentals": {
+            "A1.3: Operating systems and control systems": {
+                "Memory Management": [
+                    {
+                        "type":"pros_cons",
+                        "content":"using virtual memory",
+                        "marks":2,
+                        "word_limit":45
+                    }
+                ]
+            }
+        }
+    }
+}
